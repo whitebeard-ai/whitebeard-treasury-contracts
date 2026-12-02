@@ -1,0 +1,56 @@
+{
+  "chainId": 8453,
+  "network": "base",
+  "status": "not deployed",
+  "note": "Filled at the mainnet deployment. Until then every address is null and the application treats the feature as off. Code hashes of the audited build: code-hashes.json (published with the contracts; packages/protocol/src/abi/code-hashes.json in the application). One WhiteBeard contract per client of any type; per-client addresses live in the database.",
+  "compiler": {
+    "solc": "0.8.26",
+    "evmVersion": "cancun",
+    "optimizer": true,
+    "runs": 200,
+    "viaIR": true
+  },
+  "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "rpId": "whitebeard.ai",
+  "contracts": {
+    "WhiteBeardWebAuthnVerifier": {
+      "address": null,
+      "block": null,
+      "txHash": null
+    },
+    "WhiteBeardRegistry": {
+      "address": null,
+      "block": null,
+      "txHash": null
+    },
+    "WhiteBeardFactory": {
+      "address": null,
+      "block": null,
+      "txHash": null
+    },
+    "WhiteBeardPayoutVault": {
+      "address": null,
+      "block": null,
+      "txHash": null
+    },
+    "WhiteBeardDividend": {
+      "address": null,
+      "block": null,
+      "txHash": null
+    }
+  },
+  "roles": {
+    "adminSafe": null,
+    "guardianSafe": null,
+    "treasurySafe": null,
+    "operator": null,
+    "freezer": null,
+    "activator": null,
+    "deployer": null,
+    "billing": null,
+    "distributor": null,
+    "dividendBps": null,
+    "settlementDestinations": [],
+    "payees": []
+  }
+}
